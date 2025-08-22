@@ -1,12 +1,38 @@
-# React + Vite
+# 🌦️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Weather App** built with **React.js**, **Tailwind CSS**, and the **OpenWeather API**.  
+It allows users to search for any city and displays real-time weather details like **temperature, humidity, and wind speed** with dynamic weather icons.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🌍 Search weather by city name  
+- 🌡️ Displays temperature in Celsius  
+- 💨 Shows humidity and wind speed  
+- 🌤️ Dynamic weather icons (clear, clouds, rain, snow, etc.)  
+- 🛠️ Built using **React.js + Vite + Tailwind CSS**  
+- ⚡ Fetches live weather data from **OpenWeather API**  
+- ❌ Error handling when city is not found  
+- 🧹 Clears search input after successful search  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## 🛠️ Tech Stack
+- **React.js (Vite)** – Frontend framework  
+- **Tailwind CSS** – Styling  
+- **React Icons** – Search icon  
+- **OpenWeather API** – Weather data source  
+
+---
+
+## 🙌 Learning Purpose
+
+This project is part of my **React.js learning journey**.
+I built this app to practice:
+
+* API fetching with `fetch()`
+* Using React Hooks (`useState`, `useEffect`)
+* Tailwind CSS for responsive UI
+* Handling errors and user input
+
